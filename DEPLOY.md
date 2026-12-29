@@ -30,4 +30,4 @@ git push -u origin main
 
 `https://xukai-ye.github.io/annual-photo-card-2026/`
 
-GitHub Pages 如果使用公开仓库，仓库内的 108 张预置照片和页面都会公开可访问。页面里的上传候选、拖拽或点选交换、保存和导出都在访问者自己的浏览器中完成。
+GitHub Pages 如果使用公开仓库，仓库内的 108 张预置照片和页面都会公开可访问。页面里的上传候选、拖拽或点选交换、保存、JSON 导入和导出都在访问者自己的浏览器中完成。
