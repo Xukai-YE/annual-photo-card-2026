@@ -1,0 +1,38 @@
+{
+  "generated_at": "2026-12-29",
+  "base_directory": "outputs/GitHubPages_2026年度拼图_预置108张_待上传_20261229",
+  "records": 108,
+  "unique_slots": 108,
+  "slot_range": [
+    1,
+    108
+  ],
+  "unique_source_ids": 108,
+  "unique_assets": 108,
+  "missing_assets": [],
+  "asset_dimensions": [
+    "1040x650"
+  ],
+  "group_counts": {
+    "1": 12,
+    "2": 12,
+    "3": 12,
+    "4": 12,
+    "5": 12,
+    "6": 12,
+    "7": 12,
+    "8": 12,
+    "9": 12
+  },
+  "html_js_syntax": "node --check passed",
+  "browser_checks": [
+    "108 overview tiles rendered",
+    "9 group cards rendered",
+    "same-group slot drag swap tested",
+    "overview visible-row drag swap tested",
+    "candidate upload, placement, parked replacement, undo tested",
+    "save/load browser storage tested",
+    "first JPG download event tested"
+  ],
+  "public_asset_note": "GitHub Pages public repository exposes preloaded 108 crop assets"
+}
