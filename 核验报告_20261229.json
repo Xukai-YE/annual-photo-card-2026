@@ -32,7 +32,8 @@
     "overview visible-row drag swap tested",
     "candidate upload, placement, parked replacement, undo tested",
     "save/load browser storage tested",
-    "first JPG download event tested"
+    "first JPG download event tested",
+    "initial panel 01 browser download RMS=0 and changed_pixels=0 vs old verified output"
   ],
   "public_asset_note": "GitHub Pages public repository exposes preloaded 108 crop assets"
 }
