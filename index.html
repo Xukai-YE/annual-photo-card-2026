@@ -57,7 +57,7 @@ function renderOverview(){
   overallGrid.innerHTML=photos.map((p,index)=>{const row=Math.floor(index/9),col=index%9;const endCol=col%3===2?' col-end':'';const endRow=row%4===3?' row-end':'';return `<button class="overall-tile${endCol}${endRow}" draggable="true" data-index="${index}" title="槽位 ${String(index+1).padStart(3,'0')}"><img src="${p.src}" alt="槽位 ${String(index+1).padStart(3,'0')}"></button>`;}).join('');
   overallGrid.querySelectorAll('.overall-tile').forEach(tile=>{
     const index=Number(tile.dataset.index);
-    tile.addEventListener('click',()=>{if(!dragPayload)openPhoto(index);});
+    tile.addEventListener('click',()=>{if(selectedCandidate){placeCandidate(index);return;}if(!dragPayload)openPhoto(index);});
     tile.addEventListener('dragstart',e=>{dragPayload={type:'slot',index};e.dataTransfer.effectAllowed='move';e.dataTransfer.setData('text/plain',`slot:${index}`);e.dataTransfer.setData('application/x-slot-index',String(index));tile.classList.add('dragging');});
     tile.addEventListener('dragend',()=>{tile.classList.remove('dragging');dragPayload=null;});
     tile.addEventListener('dragover',e=>{e.preventDefault();tile.classList.add('drag-over');});
